@@ -305,6 +305,12 @@
         {
           "component": "libtiff",
           "features": []
+        },
+        {
+          "component": "mesa3d",
+          "features": [
+            "mesa3d_feature_panfrost_arm32 = true"
+          ]
         }
       ]
     },

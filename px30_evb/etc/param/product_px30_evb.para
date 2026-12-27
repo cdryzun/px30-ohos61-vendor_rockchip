@@ -13,5 +13,5 @@
 
 const.product.brand=default
 const.build.product=default
-const.product.cpu_render=true
+const.product.cpu_render=false
 const.product.name=PX30 MINI EVB

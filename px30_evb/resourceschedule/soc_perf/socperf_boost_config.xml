@@ -72,7 +72,7 @@
         <Action>
             <duration>800</duration>
             <lit_cpu_min_freq>1992000</lit_cpu_min_freq>
-            <gpu_min_freq>800000000</gpu_min_freq>
+            <gpu_min_freq>480000000</gpu_min_freq>
         </Action>
     </cmd>
     <cmd id="10016" name="pop_page">
