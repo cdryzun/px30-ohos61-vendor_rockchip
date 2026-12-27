@@ -1,3 +1,4 @@
+#include <unistd.h>
 /******************************************************************************
  *
  *  Copyright (C) 2009-2012 Broadcom Corporation
@@ -146,7 +147,10 @@ static int op(bt_opcode_t opcode, void *param)
     switch (opcode) {
         case BT_OP_POWER_ON: // BT_VND_OP_POWER_CTRL
             upio_set_bluetooth_power(UPIO_BT_POWER_OFF);
+            usleep(50000);
             upio_set_bluetooth_power(UPIO_BT_POWER_ON);
+            /* Settle AP6212A UART/CTS after power-on (matches Debian 12 --tosleep 200000) */
+            usleep(200000);
             break;
 
         case BT_OP_POWER_OFF: // BT_VND_OP_POWER_CTRL
