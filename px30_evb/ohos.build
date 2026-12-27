@@ -1,0 +1,18 @@
+{
+  "parts": {
+    "product_px30_evb": {
+      "module_list": [
+        "//vendor/rockchip/px30_evb/default_app_config:default_app_config",
+        "//vendor/rockchip/px30_evb/image_conf:custom_image_conf",
+        "//vendor/rockchip/px30_evb/preinstall-config:preinstall-config",
+        "//vendor/rockchip/px30_evb/resourceschedule:resourceschedule",
+        "//vendor/rockchip/px30_evb/etc:product_etc_conf",
+        "//vendor/rockchip/px30_evb/hals/audio:hdf_audio_config",
+        "//vendor/rockchip/px30_evb/hals/codec/:hdf_codec_config",
+        "//vendor/rockchip/px30_evb/hdf_config/uhdf:hdf_config",
+        "//vendor/rockchip/px30_evb/window_config:window_config"
+      ]
+    }
+  },
+  "subsystem": "product_px30_evb"
+}
